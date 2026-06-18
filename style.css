@@ -1,0 +1,55 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+  }
+  
+  .card-financeiro {
+    background-color: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 18px;
+    padding: 20px;
+  }
+  
+  .transacao {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: white;
+    padding: 14px;
+    border-radius: 14px;
+    border: 1px solid #e2e8f0;
+  }
+  
+  .progresso {
+    width: 40%;
+  }
+  
+  .botao-principal {
+    width: 100%;
+    background-color: #059669;
+    color: white;
+    padding: 12px;
+    border-radius: 14px;
+    font-weight: bold;
+    margin-bottom: 12px;
+    border: none;
+    cursor: pointer;
+  }
+  
+  .botao-secundario {
+    width: 100%;
+    background-color: white;
+    color: #059669;
+    padding: 12px;
+    border-radius: 14px;
+    font-weight: bold;
+    border: 1px solid #059669;
+    cursor: pointer;
+  }
+  
+  .botao-principal:hover {
+    background-color: #047857;
+  }
+  
+  .botao-secundario:hover {
+    background-color: #ecfdf5;
+  }

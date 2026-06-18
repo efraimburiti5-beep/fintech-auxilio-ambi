@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Auxílio AMBI - Dashboard</title>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="bg-slate-100 text-slate-900">
+
+  <main class="min-h-screen flex items-center justify-center p-4">
+    <section class="w-full max-w-5xl bg-white rounded-3xl shadow-xl overflow-hidden">
+
+      <header class="bg-emerald-600 text-white p-6 flex flex-col md:flex-row md:items-center md:justify-between gap-4">
+        <div>
+          <h1 class="text-3xl font-bold">Auxílio AMBI</h1>
+          <p class="text-emerald-100">Controle financeiro simples para jovens</p>
+        </div>
+
+        <div class="bg-white/20 px-4 py-2 rounded-full text-sm">
+          Olá, Efraim 👋
+        </div>
+      </header>
+
+      <div class="p-6">
+
+        <section class="mb-8">
+          <p class="text-slate-500 text-sm">Saldo disponível</p>
+          <h2 class="text-4xl font-bold text-emerald-600">R$ 1.280,50</h2>
+          <p class="text-slate-500 mt-2">Resumo financeiro do mês de junho</p>
+        </section>
+
+        <section class="grid grid-cols-1 md:grid-cols-3 gap-4 mb-8">
+          <div class="card-financeiro">
+            <p class="text-slate-500">Entradas</p>
+            <h3 class="text-2xl font-bold text-emerald-600">R$ 2.350,00</h3>
+          </div>
+
+          <div class="card-financeiro">
+            <p class="text-slate-500">Gastos</p>
+            <h3 class="text-2xl font-bold text-red-500">R$ 1.069,50</h3>
+          </div>
+
+          <div class="card-financeiro">
+            <p class="text-slate-500">Meta guardada</p>
+            <h3 class="text-2xl font-bold text-blue-500">R$ 400,00</h3>
+          </div>
+        </section>
+
+        <section class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+
+          <div class="bg-slate-50 rounded-2xl p-5">
+            <h3 class="text-xl font-bold mb-4">Últimas movimentações</h3>
+
+            <div class="space-y-3">
+              <div class="transacao">
+                <div>
+                  <p class="font-semibold">Faculdade</p>
+                  <p class="text-sm text-slate-500">Educação</p>
+                </div>
+                <span class="text-red-500 font-bold">- R$ 755,00</span>
+              </div>
+
+              <div class="transacao">
+                <div>
+                  <p class="font-semibold">Salário</p>
+                  <p class="text-sm text-slate-500">Entrada mensal</p>
+                </div>
+                <span class="text-emerald-600 font-bold">+ R$ 2.350,00</span>
+              </div>
+
+              <div class="transacao">
+                <div>
+                  <p class="font-semibold">Inglês</p>
+                  <p class="text-sm text-slate-500">Curso</p>
+                </div>
+                <span class="text-red-500 font-bold">- R$ 220,00</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="bg-emerald-50 rounded-2xl p-5">
+            <h3 class="text-xl font-bold mb-4">Meta financeira</h3>
+
+            <p class="text-slate-600 mb-3">
+              Guardar dinheiro para viagem de fim de ano.
+            </p>
+
+            <div class="w-full bg-white rounded-full h-4 mb-3">
+              <div class="bg-emerald-600 h-4 rounded-full progresso"></div>
+            </div>
+
+            <p class="text-sm text-slate-500 mb-5">40% da meta concluída</p>
+
+            <button class="botao-principal">
+              Adicionar novo gasto
+            </button>
+
+            <button class="botao-secundario">
+              Ver histórico completo
+            </button>
+          </div>
+
+        </section>
+
+      </div>
+    </section>
+  </main>
+
+</body>
+</html>
